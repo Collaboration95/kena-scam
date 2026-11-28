@@ -4,7 +4,7 @@
 
 **A scam fire drill for Singapore's seniors.** Companies run phishing drills on staff; nobody runs them for grandma. An agency officer picks a scam (bank OTP, fake police, parcel fee, grandchild in trouble) and places a drill call. The senior's phone rings, they pick up, and a live AI caller works them the way a real scammer would. When the call ends, a **gov.sg SMS** arrives: "that was a practice scam call", an awareness score, what they did well, what to watch for, and the Anti-Scam Helpline **1799**. *Kena* is Singlish for "got hit by" ("kena scammed").
 
-**Live:** https://kena-scam.18-138-63-240.sslip.io (desktop Chrome, allow the mic)
+**Live:** https://d2lt82x4b3m996.cloudfront.net (desktop Chrome, allow the mic)
 
 Built for the **ElevenLabs track**, AI Voice Hackathon, Singapore, Nov 2026.
 
